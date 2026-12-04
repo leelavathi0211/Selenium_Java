@@ -28,3 +28,31 @@ Day-3
 
 ->innertext()==gettext() and getAttribute()-to get value
 ->findelements()==queryselectAll-return list of web elements
+
+
+<!-- 4 Dec 2026 -->
+<!-- Typescript:statically typed lang  -->
+1. What are Type Annotations?
+Type annotations tell TypeScript what type of value a variable, function parameter or return value should contain OR explicitly defining type of variable
+syntax: let varname: datatype=value;
+ex. let a:number=1;
+
+2. Basic Type Annotations
+TypeScript type	|   Purpose     |	Example
+string	        Text values	        "John"
+number	        Numeric values	    25, 10.5
+boolean	        True or false	    true
+any	            Accepts any type	let a:any="sum";a=10;
+unknown	        Accepts any value but requires type checking before use	123
+void	        Function returns nothing useful	void
+null	        Intentionally empty value	    let city:null=null;
+undefined	     Value not assigned	undefined   let cuntry:undefined=undefined;
+
+- any: Disables most type checking.
+- unknown: Requires you to verify the type before using the value.
+- syntax: function funName():datatype{}
+
+3. Type Inference?
+Type of variable is decided at compile time
+ex.let amount=100; //type=number-->compiletime
+
