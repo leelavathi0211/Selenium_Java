@@ -1,43 +1,40 @@
-Playwright JAVA-----UDEMY(E0)
+<!-- Learning resources -->
+https://www.geeksforgeeks.org/typescript/typescript-tutorial/
 
-Day-1
-1.Playwright intro and advantages
-2.Download and setup of libraries
-3.GITHUB Setup
-4.Launch browser
+# To run direct ts file-->npm install -d tsx   RUN-->npx tsx filename  (The package to execute TypeScript files directly.)
+-npm install -g tsx   RUN-->tsx filename //install outside the project folder globally
+## TS Definition
+TypeScript is a statically typed superset of JavaScript that transpiles to JavaScript, making code more reliable and easier to maintain.
 
-->By default playwright launches the browser in headless mode to launch the browser normally set the properties ad false for headlessmode
-->page.close()- closes only the browser but not the entire session
-->Playwright.close()-closes and terminates the entire session
-->To maximize the browser we have to set the screensize properly by providing ht and width. Instead of hardcoding use toolkit to print the ht and width and pass the same for correct output
+-Adds static typing and modern language features.
+-Detects errors during development.
+-Improves code quality and developer productivity in large automation framework
 
-Day-2
-1.Launch url in different browsers
-2.Navigation techniques
-3.Handling various locators and basic actions
-4.Record and play and insallation of maven
+## Variables
 
-->.fill() -to add additional wait time or .type()-without wait time
-->Command to run and auto generate the code with xpaths
--open the cmd from pom path and run this command
-mvn exec:java -e -D exec.mainClass=com.microsoft.playwright.CLI -D exec.args="codegen demo.playwright.dev/todomvc"
+Variables in TypeScript are used to store data. They can be declared using let, const, or var
 
-Day-3
-1.Handling dropdown
-2.Checkbox
+- var is function-scoped and supports hoisting.Avoid using var in modern TypeScript due to its unpredictable behavior.
 
-->innertext()==gettext() and getAttribute()-to get value
-->findelements()==queryselectAll-return list of web elements
+-let(Mutable) provides block-level scoping, meaning it is confined to the block (i.e., loop or condition) in which it is declared. It helps prevent redeclaration within the same scope
 
+-const(Immutable) Similar to let in terms of scoping, const is used for variables that should not be reassigned after their initial value. Attempting to reassign a const variable results in a compile-time error.
 
-<!-- 4 Dec 2026 -->
-<!-- Typescript:statically typed lang  -->
+## Variable scopes
+1. Global Scope-var declared outside block as glob var
+
+2. Function scope- var declared inside fun and accessible only in that fun
+
+3. Block Scope- Variables declared using let and const inside a block {}(code loops) are accessible only within that block.
+
 1. What are Type Annotations?
+
 Type annotations tell TypeScript what type of value a variable, function parameter or return value should contain OR explicitly defining type of variable
 syntax: let varname: datatype=value;
 ex. let a:number=1;
 
 2. Basic Type Annotations
+
 TypeScript type	|   Purpose     |	Example
 string	        Text values	        "John"
 number	        Numeric values	    25, 10.5
@@ -53,6 +50,9 @@ undefined	     Value not assigned	undefined   let cuntry:undefined=undefined;
 - syntax: function funName():datatype{}
 
 3. Type Inference?
+
 Type of variable is decided at compile time
 ex.let amount=100; //type=number-->compiletime
 
+-Arrays-dynamic(values can be added at runtime)
+-Tuple-static(fixed size,order matters(sequence should be as per datatype))

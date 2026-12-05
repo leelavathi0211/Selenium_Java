@@ -1,5 +1,9 @@
 console.log("Hello")
 
+//var declaration
+let num:number=10;
+let emp:String="Leela";
+let info:any="add";
 
 
 //void--doesn't accept return type-CT
@@ -8,7 +12,7 @@ console.log("hello");
 }
 
 // return type as number--CT
-function check():number{
+function check(a:number,b:number):number{
     let num:number;
     num=a+b;
     return num;
