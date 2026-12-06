@@ -2,13 +2,13 @@
 https://www.geeksforgeeks.org/typescript/typescript-tutorial/
 
 # To run direct ts file-->npm install -d tsx   RUN-->npx tsx filename  (The package to execute TypeScript files directly.)
--npm install -g tsx   RUN-->tsx filename //install outside the project folder globally
+- npm install -g tsx   RUN-->tsx filename //install outside the project folder globally
 ## TS Definition
 TypeScript is a statically typed superset of JavaScript that transpiles to JavaScript, making code more reliable and easier to maintain.
 
--Adds static typing and modern language features.
--Detects errors during development.
--Improves code quality and developer productivity in large automation framework
+- Adds static typing and modern language features.
+- Detects errors during development.
+- Improves code quality and developer productivity in large automation framework
 
 ## Variables
 
@@ -16,9 +16,9 @@ Variables in TypeScript are used to store data. They can be declared using let, 
 
 - var is function-scoped and supports hoisting.Avoid using var in modern TypeScript due to its unpredictable behavior.
 
--let(Mutable) provides block-level scoping, meaning it is confined to the block (i.e., loop or condition) in which it is declared. It helps prevent redeclaration within the same scope
+- let(Mutable) provides block-level scoping, meaning it is confined to the block (i.e., loop or condition) in which it is declared. It helps prevent redeclaration within the same scope
 
--const(Immutable) Similar to let in terms of scoping, const is used for variables that should not be reassigned after their initial value. Attempting to reassign a const variable results in a compile-time error.
+- const(Immutable) Similar to let in terms of scoping, const is used for variables that should not be reassigned after their initial value. Attempting to reassign a const variable results in a compile-time error.
 
 ## Variable scopes
 1. Global Scope-var declared outside block as glob var
@@ -30,7 +30,9 @@ Variables in TypeScript are used to store data. They can be declared using let, 
 1. What are Type Annotations?
 
 Type annotations tell TypeScript what type of value a variable, function parameter or return value should contain OR explicitly defining type of variable
+
 syntax: let varname: datatype=value;
+
 ex. let a:number=1;
 
 2. Basic Type Annotations
@@ -54,5 +56,37 @@ undefined	     Value not assigned	undefined   let cuntry:undefined=undefined;
 Type of variable is decided at compile time
 ex.let amount=100; //type=number-->compiletime
 
--Arrays-dynamic(values can be added at runtime)
--Tuple-static(fixed size,order matters(sequence should be as per datatype))
+## Arrays in TypeScript
+
+- An array is a collection of multiple values stored in a single variable.
+- Arrays-dynamic(values can be added at runtime)
+
+ex.let names: Array<string> = ["Leela", "Priya"];
+
+- let employeeDetails: (string | number)[] = ["Leela",25,"Automation Engineer",2.5];
+
+let testCases: string[] = ["Login", "Signup", "Payment"];
+
+- Add an element at the end-->testCases.push("Logout");
+
+- Remove the last element-->testCases.pop();
+
+- Add an element at the beginning-->testCases.unshift("Registration");
+
+- Remove the first element-->testCases.shift();
+
+- Get array length-->console.log(testCases.length);
+
+- Check whether an element exists-->console.log(testCases.includes("Login"));
+
+## 2. Tuples in TypeScript
+A tuple is also a collection of values, but it has a fixed structure. Tuple-static(fixed size,order matters(sequence should be as per datatype))
+
+Unlike arrays, tuples allow you to define:
+
+- Which data type should be present.
+- The order of the values.
+- How many elements are expected (for a fixed-length tuple)-ex.API response
+- let employee: [string, number, boolean] = [25,"Leela",true];
+
+Error: first position expects a string, but you provided a number.
