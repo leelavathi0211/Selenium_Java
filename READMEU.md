@@ -3,6 +3,10 @@ https://www.geeksforgeeks.org/typescript/typescript-tutorial/
 
 # To run direct ts file-->npm install -d tsx   RUN-->npx tsx filename  (The package to execute TypeScript files directly.)
 - npm install -g tsx   RUN-->tsx filename //install outside the project folder globally
+## Xpaths
+- Syntax: basic xpath/axesmethod::tagname
+ex.//label[text()='Email']/following-sibling::input
+
 ## TS Definition
 TypeScript is a statically typed superset of JavaScript that transpiles to JavaScript, making code more reliable and easier to maintain.
 
@@ -90,3 +94,37 @@ Unlike arrays, tuples allow you to define:
 - let employee: [string, number, boolean] = [25,"Leela",true];
 
 Error: first position expects a string, but you provided a number.
+
+
+## Enums- a way to define a set of named constants.
+To maintain predefined values such as environment names, user roles and application status.
+
+ex.enum TestStatus {
+    Passed,
+    Failed,
+    Skipped,
+    Pending
+}
+
+let status: TestStatus = TestStatus.Passed;
+
+console.log(status);
+
+- Enums can be numeric,string and heterogenius. The value of enum will depend on the previous value of by default it's 0.
+
+
+
+
+## Union types | 
+
+A Union Type allows a variable to accept more than one data type.
+
+The pipe symbol | is used to define a union.
+When a variable or function parameter can accept multiple possible values.This prevents invalid roles from being passed accidentally.
+
+let value: string | number | boolean;
+
+value = "Leela";
+value = 25;
+value = true;
+
