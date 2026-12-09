@@ -128,3 +128,36 @@ value = "Leela";
 value = 25;
 value = true;
 
+## ANY – Accept any type of value
+When you use any, TypeScript stops checking the type of that variable.
+
+-Imagine you are receiving different types of test data from an API.
+
+## void – Function doesn't return a value
+When a function performs an operation but doesn't return anything, we use void.
+
+## never – Function never completes normally
+never represents a value that never occurs.
+
+A function can have a never return type when it:Always throws an exception, Runs an infinite loop, Never reaches its normal completion.
+
+- any-->You can give me anything.
+
+- void-->I perform a task but give nothing back.
+
+- never-->I never finish normally.
+
+## Type Assertion
+Type assertion means telling TypeScript what type of value you believe a variable contains.
+
+Sometimes TypeScript cannot identify the exact type of a value. You can explicitly tell it the type using type assertion.
+
+Important: Type assertion doesn't change the actual value at runtime. It only tells the TypeScript compiler how to treat that value.
+
+Type Annotation	                | Type Assertion
+
+Defines the type of a variable	| Tells TypeScript how to treat a value
+
+Used during declaration	        | Used when working with an existing value
+
+let name: string	            | let name = value as string
