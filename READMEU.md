@@ -161,3 +161,14 @@ Defines the type of a variable	| Tells TypeScript how to treat a value
 Used during declaration	        | Used when working with an existing value
 
 let name: string	            | let name = value as string
+
+## The for...in loop
+The for in loop can be used to iterate over a set of values as in the case of an array or a tuple.
+
+for (var val in list) { 
+   //statements 
+}
+
+## for...of loop
+The for...of loop can be used to iterate through the values of iterables
+
